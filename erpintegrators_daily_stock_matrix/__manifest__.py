@@ -3,7 +3,7 @@
  'version': '20.0.1.0',
  'category': 'Inventory/Inventory',
  'author': 'erpintegrators (Solvync Inc.)',
- 'website': 'https://erpintegrators.com',
+ 'website': 'https://erpintegrators.com/odoo-stock-shortage-calendar/?utm_source=odoo_apps&utm_medium=referral&utm_campaign=erpintegrators_daily_stock_matrix',
  'license': 'LGPL-3',
  'depends': ['stock', 'web'],
  'data': ['security/ir.access.csv',
