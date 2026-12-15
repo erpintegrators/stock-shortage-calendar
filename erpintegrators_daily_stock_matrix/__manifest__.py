@@ -1,8 +1,11 @@
 {'name': 'Stock Shortage Calendar',
- 'summary': 'Assign shortage follow-ups, track changes and preview receipt timing',
+ 'summary': (
+        'Review daily forecasts on the stock shortage dashboard. Assign follow-ups for '
+        'inventory shortage tracking and preview how receipt timing changes the forecast.'
+    ),
  'version': '20.0.1.0',
  'category': 'Inventory/Inventory',
- 'author': 'erpintegrators (Solvync Inc.)',
+ 'author': 'ERP Integrators (Solvync Inc.)',
  'website': 'https://erpintegrators.com/odoo-stock-shortage-calendar/?utm_source=odoo_apps&utm_medium=referral&utm_campaign=erpintegrators_daily_stock_matrix',
  'license': 'LGPL-3',
  'depends': ['stock', 'web'],
